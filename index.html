@@ -2,466 +2,91 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mahitha J V | Full-Stack Developer & ML Enthusiast</title>
-    <meta name="description"
-        content="Portfolio of Mahitha J V – B.Tech CS student at IIIT Pune. Full-Stack Developer specializing in MERN stack & Machine Learning.">
-    <meta name="keywords"
-        content="Mahitha, Full-Stack Developer, ML, Machine Learning, IIIT Pune, MERN, React, Portfolio">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jangamrajupalli Venkata Mahitha — AI/ML Engineer &amp; Software Developer</title>
+  <meta name="description"
+    content="Portfolio of Jangamrajupalli Venkata Mahitha — Pre-final year B.Tech CSE student at IIIT Pune (Class of 2028) building AI/ML, Generative AI, LLM/RAG, and full-stack software applications." />
+  <meta name="keywords"
+    content="Jangamrajupalli Venkata Mahitha, Mahitha JV, AI/ML Engineer, Software Developer, IIIT Pune, GenAI, LLMs, RAG, React, FastAPI, Portfolio" />
+  <meta name="author" content="Jangamrajupalli Venkata Mahitha" />
+  <meta name="theme-color" content="#0e1017" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Jangamrajupalli Venkata Mahitha — AI/ML Engineer &amp; Software Developer" />
+  <meta property="og:description"
+    content="B.Tech CSE @ IIIT Pune '28 · Building intelligent AI/ML, GenAI, and full-stack software applications." />
+  <meta property="og:url" content="https://mahithajv.github.io/portfolio/" />
+  <meta property="og:image" content="assets/mahitha-portrait.png" />
+
+  <!-- Minimal SVG Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111114' stroke='%233f3f46' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f4f4f5' font-family='monospace' font-weight='700' font-size='26'%3EMJ%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Modular Design System -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sections.css" />
 </head>
 
 <body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
 
-    <!-- Cursor Glow -->
-    <div class="cursor-glow" id="cursorGlow"></div>
+  <!-- Scroll Progress Hairline -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-    <!-- Navigation -->
-    <nav id="navbar">
-        <div class="nav-container">
-            <a href="#" class="logo">
-                <span class="logo-bracket">&lt;</span>Mahitha<span class="logo-bracket">/&gt;</span>
-            </a>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#about" data-text="About">About</a></li>
-                <li><a href="#skills" data-text="Skills">Skills</a></li>
-                <li><a href="#projects" data-text="Projects">Projects</a></li>
-                <li><a href="#activities" data-text="Activities">Activities</a></li>
-                <li><a href="#contact" data-text="Contact">Contact</a></li>
-                <li><a href="resume.pdf" target="_blank" data-text="Resume" class="nav-resume-btn">Resume</a></li>
-            </ul>
-            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
-                <span></span><span></span><span></span>
-            </button>
-        </div>
-    </nav>
+  <!-- Custom Animated Pointer -->
+  <div class="cursor-aura" id="cursorAura" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
 
-    <!-- Hero Section -->
-    <section id="hero">
-        <canvas id="heroCanvas"></canvas>
-        <div class="hero-content">
-            <div class="hero-badge">
-                <span class="badge-dot"></span>
-                Available for opportunities
-            </div>
-            <p class="hero-greeting">Hi there, I'm</p>
-            <h1 class="hero-name">
-                <span class="name-line">Mahitha</span>
-                <span class="name-line accent-text">J V</span>
-            </h1>
-            <p class="hero-tagline">
-                <span class="tagline-item">Full-Stack Developer</span>
-                <span class="tagline-separator">·</span>
-                <span class="tagline-item">ML Enthusiast</span>
-                <span class="tagline-separator">·</span>
-                <span class="tagline-item">CS @ IIIT Pune</span>
-            </p>
-            <div class="hero-buttons">
-                <a href="#projects" class="btn btn-primary">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
-                        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
-                    </svg>
-                    View Projects
-                </a>
-                <a href="#contact" class="btn btn-outline">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                        <polyline points="22,6 12,13 2,6" />
-                    </svg>
-                    Contact Me
-                </a>
-                <a href="resume.pdf" target="_blank" class="btn btn-outline">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                        <polyline points="14 2 14 8 20 8" />
-                        <line x1="16" y1="13" x2="8" y2="13" />
-                        <line x1="16" y1="17" x2="8" y2="17" />
-                        <polyline points="10 9 9 9 8 9" />
-                    </svg>
-                    Resume
-                </a>
-            </div>
-            <div class="hero-scroll-indicator">
-                <div class="scroll-line"></div>
-            </div>
-        </div>
-    </section>
+  <!-- Subtle Architectural Ambient Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-grid"></div>
+    <div class="ambient-orb ambient-orb--1"></div>
+    <div class="ambient-orb ambient-orb--2"></div>
+    <div class="ambient-noise"></div>
+  </div>
 
-    <!-- About Section -->
-    <section id="about" class="section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">01</span>
-                <h2 class="section-title">About Me</h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="about-grid">
-                <div class="about-image">
-                    <div class="image-frame">
-                        <img src="assets/profile.jpg" alt="Mahitha J V" />
-                        <div class="image-border"></div>
-                    </div>
-                </div>
-                <div class="about-text">
-                    <p>I'm a <strong>B.Tech Computer Science</strong> undergraduate at <strong>IIIT Pune</strong> with
-                        strong foundations in Data Structures, Algorithms, and core Computer Science subjects.</p>
-                    <p>I'm skilled in building full-stack web applications using the <strong>MERN stack</strong> and
-                        Python-based <strong>Machine Learning</strong> pipelines with FastAPI and Scikit-learn.</p>
-                    <p>I'm passionate about scalable software development, open-source contributions, agricultural
-                        technology, and applied Machine Learning.</p>
-                    <div class="about-stats">
-                        <div class="stat">
-                            <span class="stat-number" data-target="4">0</span>+
-                            <span class="stat-label">Projects</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number" data-target="6">0</span>+
-                            <span class="stat-label">Technologies</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number" data-target="2">0</span>+
-                            <span class="stat-label">Hackathons</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <!-- App Mounts -->
+  <div id="site-header"></div>
+  <main id="main-content" tabindex="-1"></main>
+  <div id="site-footer"></div>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">02</span>
-                <h2 class="section-title">Technical Skills</h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="skills-grid">
-                <div class="skill-card" data-tilt>
-                    <div class="skill-icon">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <polyline points="16 18 22 12 16 6" />
-                            <polyline points="8 6 2 12 8 18" />
-                        </svg>
-                    </div>
-                    <h3>Languages</h3>
-                    <div class="skill-items">
-                        <span>C</span><span>C++</span><span>Python</span><span>JavaScript</span><span>HTML</span><span>CSS</span>
-                    </div>
-                </div>
-                <div class="skill-card" data-tilt>
-                    <div class="skill-icon">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <rect x="2" y="2" width="20" height="8" rx="2" ry="2" />
-                            <rect x="2" y="14" width="20" height="8" rx="2" ry="2" />
-                            <line x1="6" y1="6" x2="6.01" y2="6" />
-                            <line x1="6" y1="18" x2="6.01" y2="18" />
-                        </svg>
-                    </div>
-                    <h3>Frameworks & Libraries</h3>
-                    <div class="skill-items">
-                        <span>React.js</span><span>Node.js</span><span>Express.js</span><span>FastAPI</span><span>LangChain</span><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span>
-                    </div>
-                </div>
-                <div class="skill-card" data-tilt>
-                    <div class="skill-icon">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <ellipse cx="12" cy="5" rx="9" ry="3" />
-                            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
-                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
-                        </svg>
-                    </div>
-                    <h3>Databases & Cloud</h3>
-                    <div class="skill-items">
-                        <span>MongoDB</span><span>MySQL</span><span>Docker</span>
-                    </div>
-                </div>
-                <div class="skill-card" data-tilt>
-                    <div class="skill-icon">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
-                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
-                        </svg>
-                    </div>
-                    <h3>Core CS</h3>
-                    <div class="skill-items">
-                        <span>DSA</span><span>OS</span><span>Computer Networks</span><span>DBMS</span><span>OOP</span>
-                    </div>
-                </div>
-                <div class="skill-card" data-tilt>
-                    <div class="skill-icon">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <path
-                                d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
-                        </svg>
-                    </div>
-                    <h3>Tools</h3>
-                    <div class="skill-items">
-                        <span>Git</span><span>GitHub</span><span>VS Code</span><span>Vite</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-label="Project details"
+    aria-hidden="true">
+    <div class="modal-panel" id="projectModalContent"></div>
+  </div>
 
-    <!-- Projects Section -->
-    <section id="projects" class="section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">03</span>
-                <h2 class="section-title">Featured Projects</h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="projects-grid">
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+      stroke-linejoin="round" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12" />
+    </svg>
+    <span id="toastText">Copied</span>
+  </div>
 
-                <article class="project-card featured">
-                    <div class="project-number">01</div>
-                    <div class="project-content">
-                        <div class="project-header">
-                            <h3>Smart Farming System</h3>
-                            <a href="https://github.com/MahithaJV/Smart-farming-system" target="_blank" rel="noopener" class="project-link" aria-label="View on GitHub">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-                                </svg>
-                            </a>
-                        </div>
-                        <div class="project-tags">
-                            <span>React.js</span><span>FastAPI</span><span>Scikit-Learn</span><span>Machine Learning</span>
-                        </div>
-                        <ul class="project-details">
-                            <li>Architected a full-stack agricultural platform leveraging machine learning to deliver real-time crop recommendations based on soil metrics and localized weather data.</li>
-                            <li>Engineered robust backend services with FastAPI and Python to process predictive models, ensuring rapid and reliable data insights.</li>
-                            <li>Built a dynamic, responsive frontend using React.js to present farmers with intuitive dashboards for farm safety monitoring and government scheme discovery.</li>
-                        </ul>
-                    </div>
-                </article>
+  <noscript>
+    <div style="max-width:680px;margin:80px auto;padding:24px;text-align:center;color:#e4e4e7;font-family:sans-serif;">
+      <h1>Jangamrajupalli Venkata Mahitha</h1>
+      <p>AI/ML Engineer | Software Developer · B.Tech CSE @ IIIT Pune (2028)</p>
+      <p>Please enable JavaScript to view the interactive portfolio, or reach out at <a
+          href="mailto:jvmahitha495@gmail.com" style="color:#a5b4fc;">jvmahitha495@gmail.com</a>.</p>
+    </div>
+  </noscript>
 
-                <article class="project-card">
-                    <div class="project-number">02</div>
-                    <div class="project-content">
-                        <div class="project-header">
-                            <h3>Lost and Found Items</h3>
-                            <div style="display: flex; gap: 8px;">
-                                <a href="https://lostandfounditems.onrender.com/" target="_blank" rel="noopener" class="project-link" aria-label="Live Demo">
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-                                        <polyline points="15 3 21 3 21 9" />
-                                        <line x1="10" y1="14" x2="21" y2="3" />
-                                    </svg>
-                                </a>
-                                <a href="https://github.com/MahithaJV/lostAndfounditems" target="_blank" rel="noopener" class="project-link" aria-label="View on GitHub">
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-                                    </svg>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="project-tags">
-                            <span>Web Development</span><span>Full-Stack</span>
-                        </div>
-                        <ul class="project-details">
-                            <li>Developed a centralized, real-time platform to streamline the reporting and recovery of lost items across the college campus.</li>
-                            <li>Designed an intuitive and responsive user interface, enabling seamless submission of lost and found reports.</li>
-                            <li>Implemented secure user flows and a robust backend to track the status of items, significantly improving the campus recovery rate.</li>
-                        </ul>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-number">03</div>
-                    <div class="project-content">
-                        <div class="project-header">
-                            <h3>Cold Mail Generator</h3>
-                            <a href="https://github.com/MahithaJV/cold-mail-genartor" target="_blank" rel="noopener" class="project-link" aria-label="View on GitHub">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-                                </svg>
-                            </a>
-                        </div>
-                        <div class="project-tags">
-                            <span>Python</span><span>LangChain</span><span>AI</span>
-                        </div>
-                        <ul class="project-details">
-                            <li>Engineered an AI-driven B2B cold email generator optimized for IT consulting and software development agencies to scale their outreach.</li>
-                            <li>Integrated LangChain and Large Language Models (LLMs) to automatically generate highly personalized, context-aware email copy based on prospect data.</li>
-                            <li>Streamlined the lead generation workflow by providing customizable templates and intelligent automation.</li>
-                        </ul>
-                    </div>
-                </article>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Activities Section -->
-    <section id="activities" class="section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">04</span>
-                <h2 class="section-title">Activities & Clubs</h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="activities-grid">
-                <div class="activity-card">
-                    <div class="activity-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="12" cy="12" r="10" />
-                            <line x1="12" y1="8" x2="12" y2="16" />
-                            <line x1="8" y1="12" x2="16" y2="12" />
-                        </svg>
-                    </div>
-                    <h3>Quantum Math Club – IIIT Pune</h3>
-                    <p class="activity-role">Head of Social Media Department, Content Writer & Doubt Solver</p>
-                    <ul>
-                        <li>Create and publish educational content on advanced mathematical and quantitative topics.
-                        </li>
-                        <li>Mentor peers by solving doubts related to mathematics, logic, and algorithmic problem
-                            solving.</li>
-                    </ul>
-                </div>
-                <div class="activity-card">
-                    <div class="activity-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <polyline points="16 18 22 12 16 6" />
-                            <polyline points="8 6 2 12 8 18" />
-                        </svg>
-                    </div>
-                    <h3>Coding Clubs – Active Member</h3>
-                    <ul>
-                        <li>Participate in competitive programming contests, hackathons, and collaborative technical
-                            projects.</li>
-                        <li>Qualified Smart India Hackathon (Internal Round) and Mumbai Hacks Hackathon through
-                            team-based problem solving and innovation.</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">05</span>
-                <h2 class="section-title">Get In Touch</h2>
-                <div class="section-line"></div>
-            </div>
-            <p class="contact-intro">I'm always open to new opportunities, collaborations, and conversations. Feel free to reach out!</p>
-            <div class="contact-cards-row">
-                <a href="mailto:jvmahitha495@gmail.com" class="contact-card" id="contact-email">
-                    <div class="contact-card-icon">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                            <polyline points="22,6 12,13 2,6" />
-                        </svg>
-                    </div>
-                    <span class="contact-card-label">Email</span>
-                    <span class="contact-card-value">jvmahitha495@gmail.com</span>
-                </a>
-                <a href="tel:+919391545020" class="contact-card" id="contact-phone">
-                    <div class="contact-card-icon">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <path
-                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-                        </svg>
-                    </div>
-                    <span class="contact-card-label">Phone</span>
-                    <span class="contact-card-value">+91-9391545020</span>
-                </a>
-                <a href="https://www.linkedin.com/in/mahitha-j-v-54a8b72aa" target="_blank" rel="noopener" class="contact-card"
-                    id="contact-linkedin">
-                    <div class="contact-card-icon">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <path
-                                d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-                            <rect x="2" y="9" width="4" height="12" />
-                            <circle cx="4" cy="4" r="2" />
-                        </svg>
-                    </div>
-                    <span class="contact-card-label">LinkedIn</span>
-                    <span class="contact-card-value">Connect with me</span>
-                </a>
-                <a href="https://github.com/MahithaJV" target="_blank" rel="noopener" class="contact-card"
-                    id="contact-github">
-                    <div class="contact-card-icon">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <path
-                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-                        </svg>
-                    </div>
-                    <span class="contact-card-label">GitHub</span>
-                    <span class="contact-card-value">@MahithaJV</span>
-                </a>
-            </div>
-            <div class="contact-form-container">
-                <form id="contactForm">
-                    <div class="form-row">
-                        <div class="form-group">
-                            <label for="form-name">Name</label>
-                            <input type="text" id="form-name" name="name" required placeholder="Your Name">
-                        </div>
-                        <div class="form-group">
-                            <label for="form-email">Email</label>
-                            <input type="email" id="form-email" name="email" required placeholder="your.email@example.com">
-                        </div>
-                    </div>
-                    <div class="form-group">
-                        <label for="form-subject">Subject</label>
-                        <input type="text" id="form-subject" name="subject" required placeholder="What is this about?">
-                    </div>
-                    <div class="form-group">
-                        <label for="form-message">Message</label>
-                        <textarea id="form-message" name="message" rows="4" required placeholder="Write your message here..."></textarea>
-                    </div>
-                    <input type="text" name="_honey" style="display:none">
-                    <input type="hidden" name="_template" value="table">
-                    <button type="submit" class="btn btn-primary btn-submit">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <line x1="22" y1="2" x2="11" y2="13"></line>
-                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-                        </svg>
-                        Send Message
-                    </button>
-                </form>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <a href="#" class="footer-logo">
-                    <span class="logo-bracket">&lt;</span>Mahitha<span class="logo-bracket">/&gt;</span>
-                </a>
-                <p>Designed & Built by Mahitha J V</p>
-                <p class="footer-year">© 2026</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+  <script type="module" src="js/main.js"></script>
 </body>
 
 </html>
